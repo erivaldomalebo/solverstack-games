@@ -1,0 +1,25 @@
+{
+	"name": "@workspace/dictionary-tools",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"import": "bun src/import-dictionary.ts",
+		"puzzles": "bun src/generate-puzzles.ts",
+		"lint": "biome check --write",
+		"format": "biome format --write",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@workspace/contracts": "workspace:*",
+		"@workspace/game-core": "workspace:*",
+		"hunspell-reader": "^10.7.0",
+		"zod": "^4.4.3"
+	},
+	"devDependencies": {
+		"@types/node": "^25",
+		"@workspace/biome-config": "workspace:*",
+		"@workspace/typescript-config": "workspace:*",
+		"typescript": "^5"
+	}
+}
