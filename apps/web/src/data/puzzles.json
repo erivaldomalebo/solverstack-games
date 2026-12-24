@@ -1,0 +1,486 @@
+{
+	"version": 1,
+	"dictionaryVersion": "2026.12-pt-pt",
+	"puzzles": [
+		{
+			"id": "casa-gato",
+			"start": "CASA",
+			"target": "GATO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "pato-lobo",
+			"start": "PATO",
+			"target": "LOBO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "gato-fogo",
+			"start": "GATO",
+			"target": "FOGO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "mesa-faca",
+			"start": "MESA",
+			"target": "FACA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "jogo-bola",
+			"start": "JOGO",
+			"target": "BOLA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-mesa",
+			"start": "CASA",
+			"target": "MESA",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "vaca-bola",
+			"start": "VACA",
+			"target": "BOLA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "fogo-ouro",
+			"start": "FOGO",
+			"target": "OURO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "gato-bola",
+			"start": "GATO",
+			"target": "BOLA",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-doce",
+			"start": "CASA",
+			"target": "DOCE",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-medo",
+			"start": "CASA",
+			"target": "MEDO",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-nome",
+			"start": "CASA",
+			"target": "NOME",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "bolo-doce",
+			"start": "BOLO",
+			"target": "DOCE",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-fogo",
+			"start": "CASA",
+			"target": "FOGO",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "casa-jogo",
+			"start": "CASA",
+			"target": "JOGO",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "sonho-porta",
+			"start": "SONHO",
+			"target": "PORTA",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "velho-mundo",
+			"start": "VELHO",
+			"target": "MUNDO",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "porta-praia",
+			"start": "PORTA",
+			"target": "PRAIA",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "mundo-sonho",
+			"start": "MUNDO",
+			"target": "SONHO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "pedra-ponte",
+			"start": "PEDRA",
+			"target": "PONTE",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "festa-noite",
+			"start": "FESTA",
+			"target": "NOITE",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "sonho-terra",
+			"start": "SONHO",
+			"target": "TERRA",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "torre-festa",
+			"start": "TORRE",
+			"target": "FESTA",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "chuva-terra",
+			"start": "CHUVA",
+			"target": "TERRA",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "sonho-noite",
+			"start": "SONHO",
+			"target": "NOITE",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "noite-terra",
+			"start": "NOITE",
+			"target": "TERRA",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "praia-noite",
+			"start": "PRAIA",
+			"target": "NOITE",
+			"minSteps": 7,
+			"level": "dificil"
+		},
+		{
+			"id": "terra-tempo",
+			"start": "TERRA",
+			"target": "TEMPO",
+			"minSteps": 7,
+			"level": "dificil"
+		},
+		{
+			"id": "festa-praia",
+			"start": "FESTA",
+			"target": "PRAIA",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "gente-coisa",
+			"start": "GENTE",
+			"target": "COISA",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "casa-pato",
+			"start": "CASA",
+			"target": "PATO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-rato",
+			"start": "CASA",
+			"target": "RATO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-bola",
+			"start": "CASA",
+			"target": "BOLA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-hora",
+			"start": "CASA",
+			"target": "HORA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-vale",
+			"start": "CASA",
+			"target": "VALE",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-boca",
+			"start": "CASA",
+			"target": "BOCA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-roda",
+			"start": "CASA",
+			"target": "RODA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-sopa",
+			"start": "CASA",
+			"target": "SOPA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-fila",
+			"start": "CASA",
+			"target": "FILA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-nova",
+			"start": "CASA",
+			"target": "NOVA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-novo",
+			"start": "CASA",
+			"target": "NOVO",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-tubo",
+			"start": "CASA",
+			"target": "TUBO",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-ramo",
+			"start": "CASA",
+			"target": "RAMO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-raiz",
+			"start": "CASA",
+			"target": "RAIZ",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-luta",
+			"start": "CASA",
+			"target": "LUTA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "casa-rede",
+			"start": "CASA",
+			"target": "REDE",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-pote",
+			"start": "CASA",
+			"target": "POTE",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-topo",
+			"start": "CASA",
+			"target": "TOPO",
+			"minSteps": 4,
+			"level": "facil"
+		},
+		{
+			"id": "casa-zero",
+			"start": "CASA",
+			"target": "ZERO",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "casa-alma",
+			"start": "CASA",
+			"target": "ALMA",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "casa-arco",
+			"start": "CASA",
+			"target": "ARCO",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "casa-lobo",
+			"start": "CASA",
+			"target": "LOBO",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "casa-arte",
+			"start": "CASA",
+			"target": "ARTE",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "casa-onda",
+			"start": "CASA",
+			"target": "ONDA",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "casa-anjo",
+			"start": "CASA",
+			"target": "ANJO",
+			"minSteps": 7,
+			"level": "dificil"
+		},
+		{
+			"id": "casa-amor",
+			"start": "CASA",
+			"target": "AMOR",
+			"minSteps": 7,
+			"level": "dificil"
+		},
+		{
+			"id": "rato-lobo",
+			"start": "RATO",
+			"target": "LOBO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "lobo-gato",
+			"start": "LOBO",
+			"target": "GATO",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "pena-faca",
+			"start": "PENA",
+			"target": "FACA",
+			"minSteps": 3,
+			"level": "facil"
+		},
+		{
+			"id": "mundo-terra",
+			"start": "MUNDO",
+			"target": "TERRA",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "ponte-praia",
+			"start": "PONTE",
+			"target": "PRAIA",
+			"minSteps": 5,
+			"level": "medio"
+		},
+		{
+			"id": "forca-poder",
+			"start": "FORCA",
+			"target": "PODER",
+			"minSteps": 6,
+			"level": "dificil"
+		},
+		{
+			"id": "coisa-tempo",
+			"start": "COISA",
+			"target": "TEMPO",
+			"minSteps": 7,
+			"level": "dificil"
+		},
+		{
+			"id": "mundo-livro",
+			"start": "MUNDO",
+			"target": "LIVRO",
+			"minSteps": 7,
+			"level": "dificil"
+		}
+	],
+	"daily": [
+		"casa-gato",
+		"pato-lobo",
+		"gato-fogo",
+		"mesa-faca",
+		"jogo-bola",
+		"casa-mesa",
+		"vaca-bola",
+		"fogo-ouro",
+		"gato-bola",
+		"casa-doce",
+		"casa-medo",
+		"casa-nome",
+		"bolo-doce",
+		"casa-fogo",
+		"casa-jogo",
+		"sonho-porta",
+		"velho-mundo",
+		"porta-praia",
+		"mundo-sonho",
+		"pedra-ponte",
+		"festa-noite",
+		"sonho-terra",
+		"torre-festa",
+		"chuva-terra",
+		"sonho-noite",
+		"noite-terra",
+		"praia-noite",
+		"terra-tempo",
+		"festa-praia",
+		"gente-coisa"
+	]
+}
